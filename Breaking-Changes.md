@@ -2,5 +2,5 @@ So, ShellJS has been a popular npm package for the past few years, and has had a
 
 We recognize that breaking changes can be difficult to work around, so we've compiled this set of migration tips, to help you navigate the breaking changes from version to version so that you can get the best of the new features. Since we took over after `v0.5.3`, we've started our guide from then onward.
 
- - Migrating from v0.5.3 to v0.6
- - Migrating from v0.6 to v0.7
+ - [Migrating from v0.5.3 to v0.6](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.5.3-to-v0.6)
+ - [Migrating from v0.6 to v0.7](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.6-to-v0.7)
