@@ -1,3 +1,5 @@
+Did we miss any features you like? Did we skip over any breaking changes you found? Feel free to document them below.
+
 ## Breaking changes
 
  - The semantics of `ln('-s', ...)` changed slightly. Relative symbolic links are now relative *to the destination*, not to the source like they were in v0.5.3. This is consistent with Unix. If you notice that your links break, you may be able to use absolute symbolic links instead using `path.resolve()`.
