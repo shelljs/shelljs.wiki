@@ -13,5 +13,5 @@ Did we miss any features you like? Did we skip over any breaking changes you fou
  - **Support for pipes!** Try out `grep('foo', 'file1.txt').sed(/o/g, 'a').to('file2.txt')`
  - Globbing available on all commands!
  - Glob behavior is more consistent with Bash, now that we've switched the [glob module](https://github.com/isaacs/node-glob)
- - stderr output and exit codes are available for all commands (similar to what `exec()` had). Checkout what `echo(cd('fake directory').stderr, ls('fake file').code)` shows.
+ - All commands output objects with `.stdout`, `.stderr`, & `.code` attributes (just like `exec()`, so checking error messages and return codes is easier than ever. Checkout what `echo(cd('fake directory').stderr, ls('fake file').code)` shows.
  - `exec()` works, even if you have a space in your username
