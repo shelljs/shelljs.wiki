@@ -1,3 +1,5 @@
+Did we miss any features you like? Did we skip over any breaking changes you found? Feel free to document them below.
+
 ## Breaking changes
 
  - We've **dropped official `v0.10` support**. It should still work for now, but we'll only be fixing easy fixes for bugs on that platform. Some new features are not available on `v0.10`.
