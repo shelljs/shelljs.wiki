@@ -1,13 +1,14 @@
 ## Derivative works
 
-Have a project related to ShellJS? Feel free to add it to the list below!
+Have a project based off ShellJS? Feel free to add it to the list below!
 
- - [shx](https://github.com/shelljs/shx): ShellJS commands exposed to your Unix/Windows commandline
- - [ShellJSBench](https://github.com/shelljs/ShellJSBench): See how the latest version of ShellJS compares in performance to Bash
+ - [shelljs/shx](https://github.com/shelljs/shx): A new project from ShellJS to expose ShellJS commands to your Unix/Windows commandline.
+ - [shelljs/benchmarks](https://github.com/shelljs/benchmarks): See how ShellJS ranks in performance compared to Bash (since sometimes it's actually faster!).
  - [BashToShellJS](https://nfischer.github.io/BashToShellJS): Transpile your Bash scripts to ShellJS right in your web browser!
 
-## Similar projects
+## Related projects
 
-Check out these similar projects. These projects solve slightly different problems than ShellJS, but are related to implementing a unix-y interface on top of Javascript.
+Check out these related projects. These projects solve slightly different problems than ShellJS, but are related to implementing a unix-y interface on top of JavaScript.
 
- - [Cash](https://github.com/dthree/cash): A non-programmatic implementation of Unix shell commands on top of Node.js
+ - [Cash](https://github.com/dthree/cash): A non-programmatic implementation of Unix shell commands on top of Node.js.
+ - [vorpaljs/bash-parser](https://github.com/vorpaljs/bash-parser): A JavaScript-based PEG for parsing shell code.
