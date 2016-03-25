@@ -4,7 +4,7 @@ Did we miss any features you like? Did we skip over any breaking changes you fou
 
  - We've **dropped official `v0.10` support**. It should still work for now, but we'll only be fixing easy fixes for bugs on that platform. Some new features are not available on `v0.10`.
  - Commands now return string-like objects, instead of vanilla JS strings. This is so that we could easily add methods without extending `String.prototype`. If you need to pass the output of a ShellJS command to a non-ShellJS function, use `.toString()`. Ex. `if(fs.existsSync(which('git').toString())) { ... }`
- - Regular strings don't have the `.to()` and `.toEnd()` methods anymore. To work around this, convert them with the [ShellString function](https://github.com/shelljs/shelljs#shellstringstr): `ShellString('this is a regular string').to('file1.txt')`
+ - Regular strings don't have the `.to()` and `.toEnd()` methods anymore. To work around this, convert them with the [ShellString function](https://github.com/shelljs/shelljs#shellstringstr): `ShellString('this is a regular string').to('file1.txt')`. Using strings currently still works for `require('shelljs/global')`, but this is deprecated, and we suggest you switch to using `ShellStrings` instead.
  - `cp()` has changed slightly when handling directories. It used to copy all the contents of a directory (not the directory itself), but now it copies the directory too. So `cp('src/', 'dest/')` creates `dest/src/`. If you need the old behavior back, try `cp('src/*', 'dest/')`. This was done to be more consistent with Unix.
  - `exec()` used to return an object with `{code, output, stderr}`. Now it returns an object with `{code, stdout, stderr}`.
 
