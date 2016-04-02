@@ -20,3 +20,4 @@ Similar rules to how dthree/cash does its [roadmap](https://github.com/dthree/ca
  - `sed()` (more options)
  - `uniq()`
  - `curl()`
+ - `clear()`
