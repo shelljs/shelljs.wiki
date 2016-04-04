@@ -4,7 +4,7 @@ Have a project based off ShellJS? Feel free to add it to the list below!
 
  - [shelljs/shx](https://github.com/shelljs/shx): A new project from ShellJS to expose ShellJS commands to your Unix/Windows commandline.
  - [shelljs/benchmarks](https://github.com/shelljs/benchmarks): See how ShellJS ranks in performance compared to Bash (since sometimes it's actually faster!).
- - [BashToShellJS](https://nfischer.github.io/BashToShellJS): Transpile your Bash scripts to ShellJS right in your web browser!
+ - [shelljs-transpiler](https://nfischer.github.io/shelljs-transpiler): Transpile your Bash scripts to ShellJS right in your web browser!
  - [n\_shell](https://github.com/nfischer/n_shell): Start a NodeJS REPL with ShellJS included by default.
 
 ## Related projects
