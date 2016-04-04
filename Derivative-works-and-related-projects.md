@@ -12,4 +12,4 @@ Have a project based off ShellJS? Feel free to add it to the list below!
 Check out these related projects. These projects solve slightly different problems than ShellJS, but are related to implementing a unix-y interface on top of JavaScript.
 
  - [Cash](https://github.com/dthree/cash): A non-programmatic implementation of Unix shell commands on top of Node.js.
- - [vorpaljs/bash-parser](https://github.com/vorpaljs/bash-parser): A JavaScript-based PEG for parsing shell code.
+ - [vorpaljs/bash-parser](https://github.com/vorpaljs/bash-parser): A JavaScript-based [PEG](https://en.wikipedia.org/wiki/Parsing_expression_grammar) for parsing shell code.
