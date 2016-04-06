@@ -21,3 +21,4 @@ Similar rules to how dthree/cash does its [roadmap](https://github.com/dthree/ca
  - `uniq()`
  - `curl()`
  - `clear()`
+ - `sleep()`
