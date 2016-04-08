@@ -15,3 +15,4 @@ Did we miss any features you like? Did we skip over any breaking changes you fou
  - Glob behavior is more consistent with Bash, now that we've switched the [glob module](https://github.com/isaacs/node-glob)
  - All commands output objects with `.stdout`, `.stderr`, & `.code` attributes (just like `exec()`, so checking error messages and return codes is easier than ever. Checkout what `echo(cd('fake directory').stderr, ls('fake file').code)` shows.
  - `exec()` works, even if you have a space in your username
+ - More consistent handling of symlinks, along with the `-L` and `-P` flags for `cp()`.
