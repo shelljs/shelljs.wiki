@@ -7,6 +7,7 @@ Did we miss any features you like? Did we skip over any breaking changes you fou
  - Regular strings don't have the `.to()` and `.toEnd()` methods anymore. To work around this, convert them with the [ShellString function](https://github.com/shelljs/shelljs#shellstringstr): `ShellString('this is a regular string').to('file1.txt')`. Using strings currently still works for `require('shelljs/global')`, but this is deprecated, and we suggest you switch to using `ShellStrings` instead.
  - `cp()` has changed slightly when handling directories. It used to copy all the contents of a directory (not the directory itself), but now it copies the directory too. So `cp('src/', 'dest/')` creates `dest/src/`. If you need the old behavior back, try `cp('src/*', 'dest/')`. This was done to be more consistent with Unix.
  - `exec()` used to return an object with the `.output` attribute. `exec()` now returns a ShellString, so `.output` has been permanently replaced with `.stdout`.
+ - `shell.exec(cmd).stdout.to('file.txt')` used to work. Now you should use `shell.exec(cmd).to('file.txt')` instead.
 
 ## Awesome features
 
