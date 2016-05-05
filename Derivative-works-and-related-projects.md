@@ -6,6 +6,7 @@ Have a project based off ShellJS? Feel free to add it to the list below!
  - [shelljs/benchmarks](https://github.com/shelljs/benchmarks): See how ShellJS ranks in performance compared to Bash (since sometimes it's actually faster!).
  - [shelljs-transpiler](https://nfischer.github.io/shelljs-transpiler): Transpile your Bash scripts to ShellJS right in your web browser!
  - [n\_shell](https://github.com/nfischer/n_shell): Start a NodeJS REPL with ShellJS included by default.
+ - A [cool YouTube visualization](https://www.youtube.com/watch?v=Z0NukFjaVsw) of the development history of ShellJS.
 
 ## Related projects
 
