@@ -1,6 +1,6 @@
 # Plugins
 
-ShellJS v1.0.0 will contain a plugin API. This is the current working version of that API.
+ShellJS v1.0.0 will contain a plugin API. This is the current working draft of that API.
 
 ```javascript
 
