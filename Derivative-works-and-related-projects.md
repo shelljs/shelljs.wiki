@@ -8,6 +8,7 @@ Have a project based off ShellJS? Feel free to add it to the list below!
  - [n\_shell](https://github.com/nfischer/n_shell): Start a NodeJS REPL with ShellJS included by default.
  - A [cool YouTube visualization](https://www.youtube.com/watch?v=Z0NukFjaVsw) of the development history of ShellJS.
  - [spelunker](https://github.com/Jeff-Russ/spelunker-node-shelljs): Execute and capture output of many shell commands at once
+ - [shelljs-exec-proxy](https://github.com/nfischer/shelljs-exec-proxy): Unlimited shelljs commands with ES6 proxies
 
 ## Related projects
 
