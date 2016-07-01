@@ -71,3 +71,33 @@ shell.use(require('shelljs-plugin-git-lfs'));
 
 shell.git.lfs(...);
 ```
+
+## `utils.plugin()`
+
+  const fooBarBazTarget = utils.plugin(
+                            fooBarTarget, // Target to put the command on.
+                            'baz', // Name of command
+                            fooBarBaz, // The implementation of the command
+                            false, // Disable option parsing
+                            { retShellString: false } // These options are sent to the command-wrapper. In this case, don't ShellString-ify the return value.
+                          );
+
+```javascript
+utils.plugin(target, name, impl, commandOptions, wrapOptions)
+```
+
+| argument | meaning |
+| -------- | ------- |
+| `target` | The object onto which to place the command |
+| `name`   | A string that will be the exposed name of the command. ex. `'cat'`, `'git'`, `'printf'` |
+| `impl`   | A function that serves as the implementation of the command |
+| `commandOptions` | An object serving as a dictionary describing available options. ex. `{n: 'noOverwrite'}` means this only takes the `-n` option. If this is any falsy value, then options will not be parsed |
+| `wrapOptions` | An object specifying various options for wrapping the command. See below for details |
+
+### `wrapOptions`
+
+| option | default value | meaning |
+| ------ | ------------- | ------- |
+| `globStart` | 1 | (**currently called `idx`**) The first argument for which to begin wildcard expansion. ex. `cat()` has `globStart=1` (don't expand the options, but do expand the filenames) while `grep()` has `globStart=2` so that it doesn't expand wildcards in the regex argument either |
+| `globEnd` | end of arguments | (**not implemented**) The last argument for which to begin wildcard expansion. If negative, it counts backward from the last argument |
+| `canReceivePipe` | false | Set this to true if your command can appear on the right-hand side of a pipe expression. ex. `shell.grep('a', 'file.txt').tr('a', 'b')` (`tr` can be on the right-hand-side) |
