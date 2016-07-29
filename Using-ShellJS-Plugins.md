@@ -1,1 +1,97 @@
-TODO
+# Using an existing plugin
+
+Using ShellJS plugins is very easy! To use `shelljs-plugin-foo`, follow these steps:
+
+## Save the package
+
+```bash
+$ npm install --save shelljs
+$ npm install --save shelljs-plugin-foo
+```
+
+## Load the plugin
+
+```js
+// index.js
+// Require all ShellJS plugins first
+require('shelljs-plugin-foo');
+
+// Require ShellJS itself
+var shell = require('shelljs'); // 'shelljs/global' is allowed instead
+
+// Require any other packages you like
+
+var ret = shell.foo(); // this function works!
+shell.echo(ret.stdout); // most plugins return a ShellString, just like ShellJS commands!
+shell.foo().grep('o').sed(/o/g, 'a'); // most plugins will be fully pipe-able
+```
+
+# Writing a plugin
+
+*Disclaimer: this API is not yet stable, and it's likely to change a bit*
+
+## Naming
+
+We recommend the following format: **`shelljs-plugin-<your command name>`**. If you're writing a `git` plugin, you'd name it `shelljs-plugin-git`.
+
+## `package.json`
+
+The most important thing is to require the most recent version of ShellJS as a **peer-dependency**. If you want to add unit tests for your plugin as well, you'll probably want it as a **dev-dependency** too:
+
+```js
+{
+  "name": "shelljs-plugin-foo",
+  "version": "0.1.0",
+  "description": "A foo plugin for ShellJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "shelljs",
+    "plugin",
+    "foo"
+  ],
+  "author": "Joe Smith",
+  "license": "MIT",
+  "devDependencies": {
+    "shelljs": "^0.7.3"
+  },
+  "peerDependencies": {
+    "shelljs": "^0.7.3"
+  }
+}
+```
+
+## Boilerplate
+
+Create a file named `index.js` and start hacking away! You'll need to implement your command as a JavaScript function, and then register that command with ShellJS. Here's an example:
+
+```js
+// This exposes the plugin utilities
+var plugin = require('shelljs/plugin');
+
+// Require whatever modules you need for your project here
+
+// Implement your command in a function, which accepts `options` as the
+// first parameter, and other arguments after that
+function fooImplementation(options, fileName) {
+  return 'Hello world';
+}
+
+// Register the new plugin as a ShellJS command
+plugin.register('foo', fooImplementation, {
+  cmdOptions: {},   // There are no supported options for this command
+});
+
+// Optionally, you can export the implementation of the command like so:
+exports.foo = fooImplementation;
+```
+
+## `plugin.register()` options
+
+`plugin.register()` can take a few different options. In the example above, we use the `cmdOptions` attribute. For the list of available options, check out [the source code](https://github.com/shelljs/shelljs/blob/master/src/common.js#L361-L369) (note: this may change rapidly as the API develops).
+
+Look at [this file](https://github.com/shelljs/plugin-open/blob/master/index.js) to see some options in action.
+
+TODO: once the API stabilizes, we'll add an actual table of options, defaults, and their meanings.
