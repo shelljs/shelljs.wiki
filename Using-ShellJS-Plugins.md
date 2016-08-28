@@ -95,3 +95,15 @@ exports.foo = fooImplementation;
 Look at [this file](https://github.com/shelljs/plugin-open/blob/master/index.js) to see some options in action.
 
 TODO: once the API stabilizes, we'll add an actual table of options, defaults, and their meanings.
+
+## README badge
+
+You should now have a functioning shelljs-plugin! Feel free to use the following README badge:
+
+[![shelljs-plugin](https://img.shields.io/badge/shelljs-plugin-brightgreen.svg?style=flat-square)](https://github.com/shelljs/shelljs/wiki/Using-ShellJS-Plugins)
+
+```
+[![shelljs-plugin](https://img.shields.io/badge/shelljs-plugin-brightgreen.svg?style=flat-square)](https://github.com/shelljs/shelljs/wiki/Using-ShellJS-Plugins)
+```
+
+Also, feel free to add your plugin to the [list of available plugins](https://github.com/shelljs/shelljs/wiki/Derivative-works-and-related-projects#plugins).
