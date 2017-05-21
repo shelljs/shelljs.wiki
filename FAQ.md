@@ -1,0 +1,23 @@
+## How can I execute local binaries? (i.e. installed under `node_modules/.bin/`)
+
+You should be able to do this easily with just one extra line:
+
+```js
+// foo.js
+process.env.PATH += (path.delimiter + path.join(__dirname, 'node_modules', '.bin'));
+shell.exec('ava --serial test.js');
+```
+
+If your script lives somewhere else, you can change the PATH as appropriate:
+
+```js
+// scripts/foo.js
+process.env.PATH += (path.delimiter + path.join(__dirname, '..', 'node_modules', '.bin')); // make sure to include '..'
+```
+
+If you need to override globally-installed binaries (perhaps you need to make sure it's your *exact* same `ava`), you can prepend to the PATH:
+
+```js
+// foo.js
+process.env.PATH = (path.join(__dirname, 'node_modules', '.bin') + path.delimiter) + process.env.PATH;
+```
