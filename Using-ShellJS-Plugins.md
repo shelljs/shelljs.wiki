@@ -92,7 +92,7 @@ exports.foo = fooImplementation;
 
 `plugin.register()` can take a few different options. In the example above, we use the `cmdOptions` attribute. For the list of available options, check out [the source code](https://github.com/shelljs/shelljs/blob/master/src/common.js#L411-L420) (**note:** this is subject to change until the API is officially released).
 
-Look at [this file](https://github.com/shelljs/plugin-open/blob/master/index.js) to see some options in action.
+Look at [this file](https://github.com/nfischer/shelljs-plugin-tr/blob/master/index.js#L69-L76) to see some options in action.
 
 TODO: once the API stabilizes, we'll add an actual table of options, defaults, and their meanings.
 
