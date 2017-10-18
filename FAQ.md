@@ -21,3 +21,17 @@ If you need to override globally-installed binaries (perhaps you need to make su
 // foo.js
 process.env.PATH = (path.join(__dirname, 'node_modules', '.bin') + path.delimiter) + process.env.PATH;
 ```
+
+## Running interactive programs with `exec()`
+
+We don't currently support running commands in `exec` which require interactive input. The correct workaround is to use the native `child_process` module:
+
+```js
+child_process.execFileSync(commandName, [arg1, arg2, ...], {stdio: 'inherit'});
+```
+
+Using `npm init` as an example:
+
+```js
+child_process.execFileSync('npm', ['init'], {stdio: 'inherit'});
+```
