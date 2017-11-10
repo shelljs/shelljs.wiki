@@ -96,6 +96,17 @@ Look at [this file](https://github.com/nfischer/shelljs-plugin-tr/blob/master/in
 
 TODO: once the API stabilizes, we'll add an actual table of options, defaults, and their meanings.
 
+| Option | Type | Default | Meaning |
+| --- | --- | --- | --- |
+| `allowGlobbing`  | Boolean        | `true`  | Should arguments be automatically glob-expanded |
+| `canReceivePipe` | Boolean        | `false` | Can this command handle piped input?            |
+| `cmdOptions`     | Boolean/Object | `false` | Pass `false` to indicate the command should not take any flags/options. Otherwise, pass an object mapping short flags to property names ([example](https://github.com/nfischer/shelljs-plugin-tr/blob/master/index.js#L69-L76)) |
+| `globStart`      | Number (int)   | `1`     | The first argument to pass 
+| `pipeOnly`       | Boolean        | `false` | Should this command **only** be allowed on the right-hand-side of pipes (e.g. `tr`?
+| `unix`           | Boolean        | `true`  | TODO(nfischer): I barely remember this option, probably needs a new name |
+| `wrapOutput`     | Boolean        | `true`  | Should output be wrapped as a `ShellString()` object? |
+| `overWrite`      | Boolean        | `false` | Only used if your plugin name conflicts with an existing ShelLJS command. If true, your plugin is used instead of the existing command. |
+
 ## README badge
 
 You should now have a functioning shelljs-plugin! Feel free to use the following README badge:
