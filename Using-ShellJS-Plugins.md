@@ -105,7 +105,7 @@ TODO: once the API stabilizes, we'll add an actual table of options, defaults, a
 | `pipeOnly`       | Boolean        | `false` | Should this command **only** be allowed on the right-hand-side of pipes (e.g. `tr`)? |
 | `unix`           | Boolean        | `true`  | TODO(nfischer): I barely remember this option, probably needs a new name |
 | `wrapOutput`     | Boolean        | `true`  | Should output be wrapped as a `ShellString()` object? |
-| `overWrite`      | Boolean        | `false` | Only used if your plugin name conflicts with an existing ShelLJS command. If true, your plugin is used instead of the existing command. |
+| `overWrite`      | Boolean        | `false` | Only used if your plugin name conflicts with an existing ShellJS command. If true, your plugin is used instead of the existing command. |
 
 ## README badge
 
