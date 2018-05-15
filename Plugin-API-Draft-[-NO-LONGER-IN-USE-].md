@@ -1,3 +1,5 @@
+# Note: please see the [final spec for plugins](https://github.com/shelljs/shelljs/wiki/Using-ShellJS-Plugins)
+
 # Plugins
 
 ShellJS v1.0.0 will contain a plugin API. This is the current working draft of that API.
