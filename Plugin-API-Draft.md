@@ -96,6 +96,7 @@ plugin.register(target, name, impl, wrapOptions)
 
 | option | default value | meaning |
 | ------ | ------------- | ------- |
+| `allowGlobbing` | false | If true, perform wildcard expanding (based on values for `globStart` and `globEnd`. Otherwise, do not perform any wildcard expansion. |
 | `globStart` | 1 | The first argument for which to begin wildcard expansion. ex. `cat()` has `globStart=1` (don't expand the options, but do expand the filenames) while `grep()` has `globStart=2` so that it doesn't expand wildcards in the regex argument either |
 | `globEnd` | end of arguments | (**not implemented**) The last argument for which to begin wildcard expansion. If negative, it counts backward from the last argument |
 | `canReceivePipe` | false | Set this to true if your command can appear on the right-hand side of a pipe expression. ex. `shell.grep('a', 'file.txt').tr('a', 'b')` (`tr` can be on the right-hand-side) |
