@@ -12,7 +12,6 @@
 
 ***
 
-  * [Plugin API Draft](https://github.com/shelljs/shelljs/wiki/Plugin-API-Draft)
   * [Using ShellJS Plugins](https://github.com/shelljs/shelljs/wiki/Using-ShellJS-Plugins)
   * [Electron compatibility](https://github.com/shelljs/shelljs/wiki/Electron-compatibility)
   * [Execute and capture output of many shell commands at once](https://github.com/shelljs/shelljs/wiki/Execute-and-capture-output-of-many-shell-commands-at-once)
