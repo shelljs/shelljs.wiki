@@ -103,7 +103,6 @@ TODO: once the API stabilizes, we'll add an actual table of options, defaults, a
 | `cmdOptions`     | Object/null    | `null`  | An object specifying the command's allowed options. If `null`, no option parsing will happen (the options string will be passed bare to your command). If `{}`, then no options will be allowed (and the first parameter your command receives will always be `{}`). Otherwise, the options-string will be parsed such that `cmdOptions: { '-f': 'foo' }` will result in your function receiving `{ foo: true }` or `{ foo: false }`, depending on if `-f` was specified. |
 | `globStart`      | Number (int)   | `1`     | The first argument to glob-expand (all arguments following this will also be glob-expanded) |
 | `pipeOnly`       | Boolean        | `false` | Should this command **only** be allowed on the right-hand-side of pipes (e.g. `tr`)? |
-| `unix`           | Boolean        | `true`  | TODO(nfischer): I barely remember this option, probably needs a new name |
 | `wrapOutput`     | Boolean        | `true`  | Should output be wrapped as a `ShellString()` object? |
 
 ## README badge
