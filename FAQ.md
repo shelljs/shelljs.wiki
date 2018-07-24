@@ -1,3 +1,7 @@
+## This doesn't work with electron!
+
+Please see our list of [known issues with Electron](https://github.com/shelljs/shelljs/wiki/Electron-compatibility). If your issue is not on the list, feel free to file a Github issue.
+
 ## How can I execute local binaries? (i.e. installed under `node_modules/.bin/`)
 
 You should be able to do this easily with just one extra line:
