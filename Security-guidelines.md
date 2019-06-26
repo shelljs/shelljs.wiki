@@ -1,0 +1,56 @@
+# `exec()` command injection
+
+`shell.exec()` is, due to the design of its API surface, vulnerable to **command injection** (where an attacker can, through improperly sanitized input, execute arbitrary code). This is illustrated in the following example:
+
+```js
+function curl(urlToDownload) {
+  shell.exec('curl ' + urlToDownload);
+}
+```
+
+While this works correctly for simple cases (ex. `urlToDownload === 'https://github.com/shelljs/shelljs/wiki/_new'`), this works correctly. However, malicious input can cause problems:
+
+```js
+curl('https://some/url ; rm -rf $HOME'); // Downloads some URL, but then deletes the user's home directory!
+```
+
+While `shell.exec()` can be very powerful, dependent modules must take care to carefully sanitize all uncontrolled input. Input can come from:
+
+* User input into CLI or GUI interfaces
+* File or directory names read from the filesystem
+* Environmental or other shell variable values
+
+Dependent modules should look into sanitizing input. The ShellJS project recommends a few modules:
+
+* [shelljs-exec-proxy](https://github.com/nfischer/shelljs-exec-proxy#security-improvements)
+* [shell-escape-tag](https://github.com/chocolateboy/shell-escape-tag)
+
+# Glob injection (all commands)
+
+Most ShellJS commands support [glob](https://github.com/isaacs/node-glob) expansion, expanding wildcards such as `*` to match files. While this is very powerful, dependent modules should exercise caution. Unsanitized user input may contain wildcard characters. Consider the following example:
+
+```js
+// Delete all files except IMPORTANT.txt
+shell.ls('*.txt').forEach(function (filename) {
+  if (filename !== 'IMPORTANT.txt') {
+    // if the file isn't IMPORTANT.txt, it's safe to delete
+    shell.rm(filename);
+  }
+});
+```
+
+However, this falls apart if there's a file in the current directory named `*.txt`. Not only is this a valid unix filename, but `shell.ls('*.txt')` will match all `.txt` files, including the literally-named `*.txt`. We'll execute `shell.rm('*.txt')` on one of the loop iterations, which will then delete all `.txt` files, including `IMPORTANT.txt`.
+
+Dependent modules can temporarily disable glob expansion using `set('-f')` ([see docs](https://github.com/shelljs/shelljs#setoptions)) like so:
+
+```js
+var files = shell.ls('*.txt');
+shell.set('-f'); // Disable glob expansion for rm().
+files.forEach(function (filename) {
+  if (filename !== 'IMPORTANT.txt') {
+    // if the file isn't IMPORTANT.txt, it's safe to delete
+    shell.rm(filename);
+  }
+});
+shell.set('+f'); // Safe to re-enable glob expansion.
+```
