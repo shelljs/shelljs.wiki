@@ -8,7 +8,7 @@ function curl(urlToDownload) {
 }
 ```
 
-While this works correctly for simple cases (ex. `urlToDownload === 'https://github.com/shelljs/shelljs/wiki/_new'`), this works correctly. However, malicious input can cause problems:
+While this works correctly for simple cases (ex. `urlToDownload === 'https://github.com/shelljs/shelljs'`), this works correctly. However, malicious input can cause problems:
 
 ```js
 curl('https://some/url ; rm -rf $HOME'); // Downloads some URL, but then deletes the user's home directory!
