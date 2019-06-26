@@ -1,4 +1,5 @@
   * [Home](https://github.com/shelljs/shelljs/wiki/Home)
+  * [Security Guidelines](https://github.com/shelljs/shelljs/wiki/Security-guidelines)
   * [Roadmap](https://github.com/shelljs/shelljs/wiki/Roadmap)
   * [Contributing](https://github.com/shelljs/shelljs/wiki/Contributing)
   * [Derivative works and related projects](https://github.com/shelljs/shelljs/wiki/Derivative-works-and-related-projects)
