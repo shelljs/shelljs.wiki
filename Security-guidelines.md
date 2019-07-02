@@ -24,6 +24,7 @@ Dependent modules should look into sanitizing input. The ShellJS project recomme
 
 * [shelljs-exec-proxy](https://github.com/nfischer/shelljs-exec-proxy#security-improvements)
 * [shell-escape-tag](https://github.com/chocolateboy/shell-escape-tag)
+* [`child_process.execFileSync()`](https://nodejs.org/api/child_process.html#child_process_child_process_execfilesync_file_args_options) or [`child_process.spawnSync()`](https://nodejs.org/api/child_process.html#child_process_child_process_spawnsync_command_args_options), if you don't need the extra features `shell.exec()` provides (ex. capturing and returning stdout/stderr, integrating with the ShellJS plugin system, etc.)
 
 # Glob injection (all commands)
 
