@@ -8,17 +8,18 @@ function curl(urlToDownload) {
 }
 ```
 
-While this works correctly for simple cases (ex. `urlToDownload === 'https://github.com/shelljs/shelljs'`), this works correctly. However, malicious input can cause problems:
+Simple cases, such as `urlToDownload === 'https://github.com/shelljs/shelljs'`, seem to work correctly. However, malicious input can cause security issues:
 
 ```js
 curl('https://some/url ; rm -rf $HOME'); // Downloads some URL, but then deletes the user's home directory!
 ```
 
-While `shell.exec()` can be very powerful, dependent modules must take care to carefully sanitize all uncontrolled input. Input can come from:
+While `shell.exec()` can be very powerful, **dependent modules must take care to carefully sanitize all uncontrolled input**. Input can come from:
 
 * User input into CLI or GUI interfaces
 * File or directory names read from the filesystem
 * Environmental or other shell variable values
+* Output from other modules or external system commands
 
 Dependent modules should look into sanitizing input. The ShellJS project recommends a few modules:
 
