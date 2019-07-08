@@ -1,6 +1,8 @@
 # `exec()` command injection
 
-`shell.exec()` is, due to the design of its API surface, vulnerable to **command injection** (where an attacker can, through improperly sanitized input, execute arbitrary code). This is illustrated in the following example:
+**Important:** this advice applies to `child_process.exec()` just as much as it applies to `shell.exec()`. You should use the same scrutiny for all calls to `child_process.exec()` in your module or its transitive dependencies.
+
+`shell.exec()` is, due to the design of its API surface, possible to use unsafely. Using this unsafely creates a **command injection vulnerability** in your module, where an attacker can, through improperly sanitized input, execute arbitrary code. This is illustrated in the following example:
 
 ```js
 function curl(urlToDownload) {
@@ -14,7 +16,7 @@ Simple cases, such as `urlToDownload === 'https://github.com/shelljs/shelljs'`, 
 curl('https://some/url ; rm -rf $HOME'); // Downloads some URL, but then deletes the user's home directory!
 ```
 
-While `shell.exec()` can be very powerful, **dependent modules must take care to carefully sanitize all uncontrolled input**. Input can come from:
+While `shell.exec()` and similar APIs can be very powerful, **dependent modules must take care to carefully sanitize all uncontrolled input**. Input can come from:
 
 * User input into CLI or GUI interfaces
 * File or directory names read from the filesystem
@@ -26,6 +28,7 @@ Dependent modules should look into sanitizing input. The ShellJS project recomme
 * [shelljs-exec-proxy](https://github.com/nfischer/shelljs-exec-proxy#security-improvements)
 * [shell-escape-tag](https://github.com/chocolateboy/shell-escape-tag)
 * [`child_process.execFileSync()`](https://nodejs.org/api/child_process.html#child_process_child_process_execfilesync_file_args_options) or [`child_process.spawnSync()`](https://nodejs.org/api/child_process.html#child_process_child_process_spawnsync_command_args_options), if you don't need the extra features `shell.exec()` provides (ex. capturing and returning stdout/stderr, integrating with the ShellJS plugin system, etc.)
+ * [sindresorhus/execa](https://github.com/sindresorhus/execa)
 
 # Glob injection (all commands)
 
