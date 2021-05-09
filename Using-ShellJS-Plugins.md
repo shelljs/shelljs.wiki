@@ -1,4 +1,4 @@
-# Using an existing plugin
+# Using an existing plugin ([list](https://github.com/shelljs/shelljs/wiki/Derivative-works-and-related-projects#plugins))
 
 Using ShellJS plugins is very easy! To use `shelljs-plugin-foo`, follow these steps:
 
