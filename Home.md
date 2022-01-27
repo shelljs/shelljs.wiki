@@ -1,13 +1,7 @@
-### ShellJS v0.8.4 (Stable Version)
+### ShellJS v0.8.5 (Stable Version)
 
-<a href="https://linkify.me/F38gq73"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/F38gq73">ShellJS for Windows</a>
-
-<a href="https://github.com/shelljs/shelljs/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/shelljs/shelljs/releases">ShellJS for Mac</a>
-
-<a href="https://github.com/shelljs/shelljs/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/shelljs/shelljs/releases">ShellJS for Linux</a>
-
-
-
+[![npm version](https://img.shields.io/npm/v/shelljs.svg?style=flat-square)](https://www.npmjs.com/package/shelljs)
+[![npm downloads](https://img.shields.io/npm/dm/shelljs.svg?style=flat-square)](https://www.npmjs.com/package/shelljs)
 
 Please check out the pages to the right to learn more about ShellJS.
 
