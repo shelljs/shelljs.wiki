@@ -18,7 +18,7 @@ Check out these related projects. These projects solve slightly different proble
 
 ## Plugins
 
-Check out the available ShellJS plugins! If you wrote a plugin, feel free to add it here:
+Check out the available [ShellJS plugins](https://github.com/shelljs/shelljs/wiki/Using-ShellJS-Plugins)! If you wrote a plugin, feel free to add it here:
 
  - [shelljs-plugin-open](https://github.com/shelljs/plugin-open): An experimental ShellJS plugin to emulate OS X's `open` command!
  - [shelljs-plugin-tr](https://github.com/nfischer/shelljs-plugin-tr): The unix `tr` command.
