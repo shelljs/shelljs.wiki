@@ -6,3 +6,5 @@ If you find anything missing from these pages, feel more than welcome to add it 
 
  - [Migrating from v0.5.3 to v0.6](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.5.3-to-v0.6)
  - [Migrating from v0.6 to v0.7](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.6-to-v0.7)
+ - [Migrating from v0.7 to v0.8](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.7-to-v0.8)
+ - [Migrating from v0.8 to v0.9](https://github.com/shelljs/shelljs/wiki/Migrating-from-v0.8-to-v0.9)
