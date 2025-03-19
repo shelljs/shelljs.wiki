@@ -9,7 +9,8 @@ Did we miss any features you like? Did we skip over any breaking changes you fou
 
  - `shell.cmd()` has arrived! This is the more secure alternative to `shell.exec()`. This only supports synchronous use cases for now, but we recommend you switch if possible.
  - We've switched to `fast-glob` as the wildcard expansion implementation! This should mean a modest performance boost for all ShellJS commands.
- - Better compatibility with node bundlers
+ - Better compatibility with node bundlers.
+ - Lots of fixes for unix compatibility.
 
 ## See the full changelog
 
